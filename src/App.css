@@ -1,0 +1,19 @@
+.slide-bg {
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* Dark overlay like Netflix */
+.slide-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* Keep content above overlay */
+.slide-bg .container {
+  position: relative;
+  z-index: 2;
+}
